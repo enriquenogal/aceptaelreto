@@ -1,7 +1,5 @@
 //TLE
-
-package a2025Reg;
-
+package unresolved;
 
 import java.util.Map;
 import java.util.Scanner;
@@ -43,19 +41,15 @@ public class Ejercicio841 {
     }
 
     private static void mostrarSalida(TreeMap<Integer, Integer> tm) {
-        boolean correcto = true, primero = true;
+        boolean correcto = true;
         int resta, anterior = Integer.MAX_VALUE;
         for (Map.Entry<Integer, Integer> entry : tm.entrySet()) {
-            int key = entry.getKey();
-            int value = entry.getValue();
-            resta = value - key;
-            if (resta >= anterior && !primero) {
+            resta = entry.getValue() - entry.getKey();
+            if (resta >= anterior) {
                 correcto = false;
                 break;
-            } else {
-                anterior = resta;
-                primero = false;
             }
+            anterior = resta;
         }
         if (correcto) {
             System.out.println("SI");

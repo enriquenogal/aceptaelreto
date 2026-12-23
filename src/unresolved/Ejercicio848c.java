@@ -1,6 +1,6 @@
 //mle
 
-package a2025Reg;
+package unresolved;
 
 import java.util.ArrayDeque;
 import java.util.Scanner;
